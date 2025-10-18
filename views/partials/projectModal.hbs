@@ -1,0 +1,43 @@
+<!-- Modal Add Project -->
+<div class="modal fade" id="projectModal" tabindex="-1" aria-labelledby="projectModalLabel" aria-hidden="true">
+    <div class="modal-dialog modal-lg">
+        <div class="modal-content">
+            <div class="modal-header">
+                <h5 class="modal-title" id="projectModalLabel">Add Project</h5>
+                <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+            </div>
+            <div class="modal-body">
+                <form action="/project/create" method="POST" enctype="multipart/form-data" id="projectForm">
+                    <div class="mb-3">
+                        <label for="projectName" class="form-label">Project Name</label>
+                        <input type="text" id="projectName" name="name" class="form-control" required>
+                    </div>
+                    <div class="mb-3">
+                        <label for="projectDescription" class="form-label">Description</label>
+                        <textarea id="projectDescription" name="description" class="form-control" rows="3" required></textarea>
+                    </div>
+                    <div class="mb-3">
+                        <label for="projectTechnologies" class="form-label">Technologies (comma separated)</label>
+                        <input type="text" id="projectTechnologies" name="technologies" class="form-control" placeholder="Next.js, TypeScript, Tailwind" required>
+                    </div>
+                    <div class="mb-3">
+                        <label for="projectRepository" class="form-label">Repository URL</label>
+                        <input type="url" id="projectRepository" name="repository" class="form-control" placeholder="https://github.com/...">
+                    </div>
+                    <div class="mb-3">
+                        <label for="projectDemo" class="form-label">Live Demo URL</label>
+                        <input type="url" id="projectDemo" name="demo" class="form-control" placeholder="https://...">
+                    </div>
+                    <div class="mb-3">
+                        <label for="projectImage" class="form-label">Project Image (optional)</label>
+                        <input type="file" id="projectImage" name="image" class="form-control" accept="image/*">
+                    </div>
+                </form>
+            </div>
+            <div class="modal-footer">
+                <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Close</button>
+                <button type="submit" form="projectForm" class="btn btn-primary">Add Project</button>
+            </div>
+        </div>
+    </div>
+</div>
